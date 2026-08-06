@@ -1,9 +1,9 @@
-# browser-image-converter
+# wasm-image-converter
 
 Convert images between formats entirely in the browser. No upload, no server, no accounts.
 
 ```ts
-import { convert } from 'browser-image-converter';
+import { convert } from 'wasm-image-converter';
 
 const { blob, filename } = await convert(file, { to: 'jpeg', quality: 80 });
 ```
@@ -28,7 +28,7 @@ A production deployment of this is at **[imgc.letvr.com](https://imgc.letvr.com)
 ## Install
 
 ```bash
-npm install browser-image-converter
+npm install wasm-image-converter
 ```
 
 Requires a bundler that understands `new Worker(new URL(...), { type: 'module' })` — Vite, Rollup and webpack 5 all do.

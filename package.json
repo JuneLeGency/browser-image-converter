@@ -1,5 +1,5 @@
 {
-  "name": "browser-image-converter",
+  "name": "wasm-image-converter",
   "version": "0.1.0",
   "description": "Convert images between formats entirely in the browser. No upload, no server.",
   "type": "module",
@@ -24,7 +24,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/JuneLeGency/browser-image-converter.git"
+    "url": "git+https://github.com/JuneLeGency/wasm-image-converter.git"
   },
   "homepage": "https://imgc.letvr.com",
   "dependencies": {
