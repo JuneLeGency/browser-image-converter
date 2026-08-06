@@ -1,0 +1,44 @@
+{
+  "name": "browser-image-converter",
+  "version": "0.1.0",
+  "description": "Convert images between formats entirely in the browser. No upload, no server.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "image",
+    "converter",
+    "heic",
+    "avif",
+    "webp",
+    "jpeg-xl",
+    "webassembly",
+    "wasm",
+    "privacy",
+    "client-side",
+    "no-upload"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuneLeGency/browser-image-converter.git"
+  },
+  "homepage": "https://imgc.letvr.com",
+  "dependencies": {
+    "@jsquash/avif": "^2.1.1",
+    "@jsquash/jpeg": "^1.6.0",
+    "@jsquash/jxl": "^1.3.0",
+    "@jsquash/png": "^3.1.1",
+    "@jsquash/webp": "^1.5.0",
+    "libheif-js": "^1.19.8"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}
